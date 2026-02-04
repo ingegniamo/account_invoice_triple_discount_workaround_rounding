@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 {
-    'name': "",
+    'name': "Account invoice triple discount workaround rounding",
     
     'summary': "",
   
@@ -12,10 +12,10 @@
   
     'version': '18.0.0.1',
   
-    'website'METTERE LINK GITHUB completo: "https://github.com/ingegniamo",
+    'website': "https://github.com/ingegniamo/account_invoice_triple_discount_workaround_rounding",
 
     # any module necessary for this one to work correctly
-    'depends': [],
+    'depends': ['account_invoice_triple_discount'],
     
     # always loaded
     'data': [],

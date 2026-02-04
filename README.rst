@@ -1,30 +1,36 @@
-Title
-=======
+    Account Invoice Triple Discount Workaround Rounding
+    ===================================================
 
-Description
-==============
+    Description
+    ===========
 
-Configuration
-=============
+    Questo modulo serve per bypassare il problema dello sconto 100% che viene memorizzato con dei decimali alla fine.
 
-Usage
-=====
-Description usage
+    Configuration
+    =============
 
+    No specific configuration is required.
 
-Dependencies
-===============
+    Usage
+    =====
 
+    The module automatically handles the rounding of the discount field when it is set to 100%.
 
-Credits
-=======
+    Dependencies
+    ============
 
-Authors
-=======
+    * account_invoice_triple_discount
 
-* STeSI Consulting
+    Credits
+    =======
 
-Contributors
-============
+    Authors
+    =======
 
-* Moccia Francesco <moccia.f@stesi.consulting>
+    * STeSI Consulting
+
+    Contributors
+    ============
+
+    * Michele <dicroce.m@stesi.consulting>
+    
