@@ -4,7 +4,6 @@ import logging
 from odoo import models, fields, api, _
 from odoo.exceptions import UserError, ValidationError
 from odoo.tools import float_round, sql
-from odoo.addons.account_invoice_triple_discount import Triple
 _logger = logging.getLogger(__name__)
 
 
