@@ -28,6 +28,9 @@ class AccountMoveLine(models.Model):
     ]
     def init(self):
         super().init()
-        sql.drop_constraint(self.env.cr, "account_move_line","account_move_line_discount1_limit" )
-        sql.drop_constraint(self.env.cr, "account_move_line","account_move_line_discount2_limit" )
-        sql.drop_constraint(self.env.cr, "account_move_line","account_move_line_discount3_limit" )
+        if sql.constraint_definition(self.env.cr, 'account_move_line', 'account_move_line_discount1_limit'):
+            sql.drop_constraint(self.env.cr, 'account_move_line', 'account_move_line_discount1_limit')
+        if sql.constraint_definition(self.env.cr, 'account_move_line', 'account_move_line_discount2_limit'):
+            sql.drop_constraint(self.env.cr, 'account_move_line', 'account_move_line_discount2_limit')
+        if sql.constraint_definition(self.env.cr, 'account_move_line', 'account_move_line_discount3_limit'):
+            sql.drop_constraint(self.env.cr, 'account_move_line', 'account_move_line_discount3_limit')
